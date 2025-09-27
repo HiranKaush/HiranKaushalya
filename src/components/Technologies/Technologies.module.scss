@@ -1,0 +1,66 @@
+.wrapper {
+  background: #f9f9f9;
+  padding: 2rem 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.techContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.leftColumn,
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 48%;
+}
+
+.techItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.techItem:hover {
+  transform: translateY(-5px);
+}
+
+.techIcon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.techName {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .techContainer {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .leftColumn,
+  .rightColumn {
+    width: 100%;
+  }
+}
